@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+</head>
+<body  style="text-align: center; background: rgb(255, 255, 148); ">
+    <br><br>
+    <form action="/submit" method="post">
+    Name:<input type="text" name="stname"><br><br>
+
+     Email:<input type="email" name="email"><br><br>
+
+     id number:<input type="tel" name="id" pattern="[0-9]{10}" ><br><br>
+
+     Gender:<input type="radio" name="Gender" value="male"> Male
+    <input type="radio" name="Gender" value="female"> Female<br><br>
+<!-- Select branch drop down-->
+     Branch:<select name="branch">
+        <option value="CSE">CSE</option>
+        <option value="ECE">ECE</option>
+        <option value="EEE">EEE</option>
+        <option value="CS-IT">CS-IT</option>
+        <option value="MECH">MECH</option>
+        <option value="ELECT">ELECT</option>
+        <option value="CIVIL">CIVIL</option>
+        <option value="LAW">LAW</option>
+        <option value="BIO-TECH">BIO-TECH</option>
+     </select>
+     <br><br>
+     Year of study:<select name="year">
+        <option value=" 1st">1 st year</option>
+        <option value=" 2nd">2 nd year</option>
+        <option value=" 3rd">3 rd year</option>
+        <option value=" 4th">4 th year</option>
+     </select>
+<br><br>
+     <!--checkboxes (comment tag)-->
+    Hobbies:<input type="checkbox" name="hobbies" value="reading">Reading
+            <input type="checkbox" name="hobbies" value="daning">Dancing
+            <input type="checkbox" name="hobbies" value="singing">singing
+            <input type="checkbox" name="hobbies" value="coding">Coding
+            <input type="checkbox" name="hobbies" value="cooking">Cooking<br><br>
+
+            address:
+      <textarea name="message" rows="5" cols="20"></textarea><br><br>
+
+ Phone number:<input type="tel" name="phone" pattern="[0-9]{10}"><br><br>
+ 
+ <input type="reset" value="reset">
+    <input type="submit" value="submit"><br>
+    </form>
+</body>
+</html>
